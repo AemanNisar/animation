@@ -1,0 +1,44 @@
+@import "tailwindcss";
+
+:root {
+  --background: #ffffff;
+  --foreground: #171717;
+  --font-poppins: var(--font-poppins);
+  --font-lobster: var(--font-lobster);
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  /* --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono); */
+  --font-poppins: var(--font-poppins);
+  --font-lobster: var(--font-lobster);
+
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #0a0a0a;
+    --foreground: #ededed;
+  }
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  /* font-family: Arial, Helvetica, sans-serif; */
+}
+.font-lobster {
+  font-family: var(--font-lobster), sans-serif;
+  /* text-shadow: 2px yellow; */
+  text-shadow: 2px 2px 4px rgba(255, 255, 0, 0.5);
+}
+.font-poppins {
+  font-family: var(--font-poppins), sans-serif;
+    text-shadow: yellow;
+
+}
+.text-glow-green {
+  text-shadow: 0 0 5px #10b981, 0 0 10px #10b981, 0 0 20px #10b981;
+}
